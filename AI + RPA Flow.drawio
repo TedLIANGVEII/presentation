@@ -1,0 +1,124 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="HNQgDkHJTITNjC-57y9c">
+    <mxGraphModel dx="1414" dy="841" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-4" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;div&gt;&lt;b&gt;AI Chat Bot&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;用户报修&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="50" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-5" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="220" />
+              <mxPoint x="340" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-30" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));&quot;&gt;AI分析&lt;/span&gt;&lt;/div&gt;&lt;div&gt;命中问题&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-31" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-32" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-33" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="VEII RPA Tool&lt;div&gt;Auto Fix&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="380" x="472.5" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;div&gt;CICI App / VEII Message Center&lt;/div&gt;Auto Fix关键节点同步USER" vertex="1">
+          <mxGeometry height="70" width="375" x="475" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;ITSM&lt;/div&gt;&lt;div&gt;创建工单&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="160" x="260" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-35" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-39" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="E1AJf_lPcgt2vLGhZlKu-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));&quot;&gt;Auto Fix&lt;/span&gt;&lt;/div&gt;&lt;div&gt;USER结果&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;验收&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="140" x="910" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-36" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;" target="E1AJf_lPcgt2vLGhZlKu-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-37" connectable="0" parent="E1AJf_lPcgt2vLGhZlKu-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=14;" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.2621" y="3" as="geometry">
+            <mxPoint x="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-40" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E1AJf_lPcgt2vLGhZlKu-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-41" connectable="0" parent="E1AJf_lPcgt2vLGhZlKu-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=15;" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.8621" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-13" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;是否解决？&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="915" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;ITSM&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Auto Fix关键节点&lt;/span&gt;备注工单&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="370" x="477.5" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;ITSM&lt;/div&gt;关闭工单" vertex="1">
+          <mxGeometry height="70" width="150" x="1120" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(51, 51, 51), rgb(193, 193, 193));&quot;&gt;通知USER处理结果&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="1115" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-38" edge="1" parent="1" source="E1AJf_lPcgt2vLGhZlKu-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="E1AJf_lPcgt2vLGhZlKu-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;ITSM&lt;/div&gt;升级工单&lt;div&gt;转人工处理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="160" x="900" y="348.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-47" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ASW CICI&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="130" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-48" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ePSM&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="360" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-49" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ePSM&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="782.5" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-50" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ePSM&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="1000" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-51" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ePSM&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="1210" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-52" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ASW CICI&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="350" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-53" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ASW CICI&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="680" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-54" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ASW CICI&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="970" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-55" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ASW CICI&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="1120" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-56" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;VEII Msg Center&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="760" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1AJf_lPcgt2vLGhZlKu-57" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;VEII Msg Center&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="1200" y="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
